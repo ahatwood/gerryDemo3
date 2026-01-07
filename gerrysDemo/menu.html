@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Menu — Gerry's Variety</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gerry's Variety</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="index.html"><svg class="nav-icon"><use href="icons.svg#home"></use></svg>Home</a>
+        <a href="about.html"><svg class="nav-icon"><use href="icons.svg#info"></use></svg>About</a>
+        <a href="merch.html"><svg class="nav-icon"><use href="icons.svg#shop"></use></svg>Merch</a>
+        <a href="menu.html" aria-current="page"><svg class="nav-icon"><use href="icons.svg#food"></use></svg>Menu</a>
+        <a href="contact.html"><svg class="nav-icon"><use href="icons.svg#phone"></use></svg>Contact</a>
+      </nav>
+
+      <label class="lang-wrap">
+        <select id="lang-select" class="lang-select" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Menu</h1>
+    <p class="lead">Fresh breakfast, sandwiches, snacks, and hot drinks — made to order.</p>
+
+    <div class="menu-hero">
+      <img src="images/Unknown.jpeg" alt="Breakfast Sandwich" />
+      <div class="menu-hero-copy">
+        <h3>Featured — Breakfast Sandwich</h3>
+        <p>Warm egg and melty cheese with your choice of bacon or sausage — made to order. <strong>$4.50</strong></p>
+        <p><a class="btn" href="#breakfast">Order In-Store</a></p>
+      </div>
+    </div>
+
+    <section id="breakfast" class="menu-section">
+      <h2><svg class="icon" style="margin-right:.5rem"><use href="icons.svg#coffee"></use></svg>Breakfast</h2>
+      <ul class="menu-list">
+        <li><strong>Breakfast Sandwich</strong> — Egg, cheese, choice of bacon or sausage — $4.50</li>
+        <li><strong>Bagel & Cream Cheese</strong> — Plain or everything — $2.25</li>
+        <li><strong>Oatmeal Cup</strong> — Brown sugar & raisins — $2.00</li>
+        <li><strong>Fresh Fruit Cup</strong> — Seasonal fruit — $3.50</li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2><svg class="icon" style="margin-right:.5rem"><use href="icons.svg#shop"></use></svg>Sandwiches & Deli</h2>
+      <ul class="menu-list">
+        <li><strong>Tuna Melt</strong> — Tuna, cheddar, toasted on sourdough — $6.50</li>
+        <li><strong>Turkey Club</strong> — Turkey, bacon, lettuce, tomato — $7.25</li>
+        <li><strong>Ham & Swiss</strong> — Classic deli on a roll — $6.00</li>
+        <li><strong>Grilled Cheese</strong> — Cheddar on sourdough — $4.00</li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2><svg class="icon" style="margin-right:.5rem"><use href="icons.svg#star"></use></svg>Snacks & Sides</h2>
+      <ul class="menu-list">
+        <li><strong>Chips</strong> — Assorted bags — $1.50</li>
+        <li><strong>Cookie</strong> — Chocolate chip or oatmeal — $1.75</li>
+        <li><strong>Yogurt Parfait</strong> — Layers of yogurt, granola, fruit — $3.75</li>
+      </ul>
+    </section>
+
+    <section class="menu-section">
+      <h2><svg class="icon" style="margin-right:.5rem"><use href="icons.svg#coffee"></use></svg>Drinks</h2>
+      <ul class="menu-list">
+        <li><strong>Small Coffee</strong> — Brewed fresh — $1.75</li>
+        <li><strong>Large Coffee</strong> — Brewed fresh — $2.25</li>
+        <li><strong>Fountain Soda</strong> — Small / Large — $1.50 / $2.00</li>
+        <li><strong>Bottled Water</strong> — $1.25</li>
+      </ul>
+    </section>
+
+    <p style="margin-top:1.25rem">Questions or orders? See <a href="contact.html">Contact</a> or stop by in-store.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; Gerry's Variety Store</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
