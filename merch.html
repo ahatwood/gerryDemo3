@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merch — Gerry's Variety</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gerry's Variety</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="index.html" data-i18n="nav.home"><svg class="nav-icon"><use href="icons.svg#home"></use></svg>Home</a>
+        <a href="about.html" data-i18n="nav.about"><svg class="nav-icon"><use href="icons.svg#info"></use></svg>About</a>
+        <a href="merch.html" data-i18n="nav.merch"><svg class="nav-icon"><use href="icons.svg#shop"></use></svg>Merch</a>
+        <a href="menu.html" data-i18n="nav.menu"><svg class="nav-icon"><use href="icons.svg#food"></use></svg>Menu</a>
+        <a href="contact.html" data-i18n="nav.contact"><svg class="nav-icon"><use href="icons.svg#phone"></use></svg>Contact</a>
+      </nav>
+
+      <label class="lang-wrap">
+        <select id="lang-select" class="lang-select" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 data-i18n="merch.title">Merch</h1>
+    <p class="lead" data-i18n="merch.lead">Grab a keepsake or a gift — show your Gerry's love.</p>
+
+    <div class="merch-grid">
+      <div class="product">
+        <img src="images/gerrysMerch.jpg" alt="Gerry's Merch" />
+        <h4>Gerry's Tee</h4>
+        <p class="price">$20.00</p>
+      </div>
+      <div class="product">
+        <img src="images/gerrysMerch.jpg" alt="Gerry's Merch" />
+        <h4>Cap</h4>
+        <p class="price">$15.00</p>
+      </div>
+      <div class="product">
+        <img src="images/gerrysMerch.jpg" alt="Gerry's Merch" />
+        <h4>Mug</h4>
+        <p class="price">$10.00</p>
+      </div>
+    </div>
+
+    <section class="food-info" style="margin-top:1.25rem">
+      <h2>Quick Bites & Deli</h2>
+      <p>Gerry's also serves fresh food — breakfast, sandwiches, snacks and hot drinks. <a href="menu.html">View our menu</a>.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; Gerry's Variety Store</p></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

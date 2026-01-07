@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gerry's Variety Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">Gerry's Variety</a>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav id="nav" class="nav">
+          <a href="index.html" data-i18n="nav.home"><svg class="nav-icon"><use href="icons.svg#home"></use></svg>Home</a>
+          <a href="about.html" data-i18n="nav.about"><svg class="nav-icon"><use href="icons.svg#info"></use></svg>About</a>
+          <a href="merch.html" data-i18n="nav.merch"><svg class="nav-icon"><use href="icons.svg#shop"></use></svg>Merch</a>
+          <a href="menu.html" data-i18n="nav.menu"><svg class="nav-icon"><use href="icons.svg#food"></use></svg>Menu</a>
+          <a href="contact.html" data-i18n="nav.contact"><svg class="nav-icon"><use href="icons.svg#phone"></use></svg>Contact</a>
+        </nav>
+
+        <label class="lang-wrap">
+          <select id="lang-select" class="lang-select" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="es">ES</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-large home-hero">
+        <img src="images/thisIsJerrys.jpg" alt="This is Gerry's" class="hero-img" />
+        <div class="hero-overlay"></div>
+        <div class="hero-copy container">
+          <h1 data-i18n="hero.title">Gerry's — Neighborhood Variety & More</h1>
+          <p class="lead" data-i18n="hero.lead">A friendly local shop with essentials, unique finds, and a warm welcome — open every day.</p>
+            <p class="hero-ctas">
+            <a class="btn" href="merch.html" data-i18n="hero.cta">Shop Now</a>
+            <a class="btn secondary btn-visit" href="contact.html">Visit & Hours</a>
+          </p>
+        </div>
+      </section>
+
+      <section class="container features-row">
+        <div class="card">
+          <h3>Shop Local</h3>
+          <p>Quality essentials and hand-picked local favorites.</p>
+        </div>
+        <div class="card">
+          <h3>Everyday Convenience</h3>
+          <p>Snacks, drinks, tickets, and helpful services in one spot.</p>
+        </div>
+        <div class="card">
+          <h3>Friendly Team</h3>
+          <p>We know our customers — expect a genuine welcome every visit.</p>
+        </div>
+      </section>
+
+      <section class="merch-strip container">
+        <h2 data-i18n="home.featured">Featured Merch</h2>
+        <div class="merch-row">
+          <a class="merch-item" href="merch.html"><img src="images/gerrysMerch.jpg" alt="Gerry's Tee"/><span>Gerry's Tee</span></a>
+          <a class="merch-item" href="merch.html"><img src="images/gerrysMerch.jpg" alt="Gerry's Cap"/><span>Gerry's Cap</span></a>
+          <a class="merch-item" href="merch.html"><img src="images/gerrysMerch.jpg" alt="Gerry's Mug"/><span>Gerry's Mug</span></a>
+        </div>
+      </section>
+
+      <section class="highlights container">
+        <div class="highlight-grid">
+          <div class="highlight-card highlight-1">
+            <div class="highlight-icon"><svg class="icon"><use href="icons.svg#shop"></use></svg></div>
+            <h4>Quick Bites</h4>
+            <p>Fresh breakfast and deli options every morning.</p>
+          </div>
+
+          <div class="highlight-card highlight-2">
+            <div class="highlight-icon"><svg class="icon"><use href="icons.svg#info"></use></svg></div>
+            <h4>Useful Services</h4>
+            <p>Notary, ticket kiosks, and postal conveniences.</p>
+          </div>
+
+          <div class="highlight-card highlight-3">
+            <div class="highlight-icon"><svg class="icon"><use href="icons.svg#map"></use></svg></div>
+            <h4>Local Finds</h4>
+            <p>Curated local goods and nostalgic treats.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews container">
+        <h2>Customer favorites</h2>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="avatar bg-1">TG</div>
+            <div class="review-body">
+              <div class="review-meta"><strong>Timothy G.</strong> — Exeter, NH</div>
+              <div class="stars" aria-hidden="true">
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+              </div>
+              <p class="review-text">Gerry's lives in my head rent free. I advertise them for free on my jeep.</p>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="avatar bg-2">SG</div>
+            <div class="review-body">
+              <div class="review-meta"><strong>Skye G.</strong> — New Port Richey, FL</div>
+              <div class="stars" aria-hidden="true">
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+                <svg class="star"><use href="icons.svg#star"></use></svg>
+              </div>
+              <p class="review-text">One stop shopping — deli, notary, hardware and more.</p>
+            </div>
+          </article>
+        </div>
+        <p style="text-align:center;margin-top:1rem"><a href="about.html">Read more reviews</a></p>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; Gerry's Variety Store</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

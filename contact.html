@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Gerry's Variety</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Gerry's Variety</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav" class="nav">
+        <a href="index.html" data-i18n="nav.home"><svg class="nav-icon"><use href="icons.svg#home"></use></svg>Home</a>
+        <a href="about.html" data-i18n="nav.about"><svg class="nav-icon"><use href="icons.svg#info"></use></svg>About</a>
+        <a href="merch.html" data-i18n="nav.merch"><svg class="nav-icon"><use href="icons.svg#shop"></use></svg>Merch</a>
+        <a href="menu.html" data-i18n="nav.menu"><svg class="nav-icon"><use href="icons.svg#food"></use></svg>Menu</a>
+        <a href="contact.html" data-i18n="nav.contact"><svg class="nav-icon"><use href="icons.svg#phone"></use></svg>Contact</a>
+      </nav>
+
+      <label class="lang-wrap">
+        <select id="lang-select" class="lang-select" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1 data-i18n="contact.title">Contact Us</h1>
+    <div class="contact-hero">
+      <p><strong>Have a question?</strong> Call or stop by — we're open every day <span class="small">7:30AM–9:00PM</span></p>
+      <p class="small">Phone: <a href="tel:6035835164">(603) 583-5164</a></p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form">
+        <div class="contact-card">
+          <h3 data-i18n="contact.formTitle">Send us a message</h3>
+          <form action="#" method="post">
+            <label data-i18n-label="contact.name">Name<input type="text" name="name" required></label>
+            <label data-i18n-label="contact.email">Email<input type="email" name="email" required></label>
+            <label data-i18n-label="contact.message">Message<textarea name="message" rows="5" required></textarea></label>
+            <div style="display:flex;gap:0.6rem;align-items:center;margin-top:.5rem">
+              <button class="btn" type="submit" data-i18n="contact.send">Send Message</button>
+              <button class="btn secondary" id="visit-btn" type="button">Visit & Hours</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <aside class="contact-side">
+        <div id="details" class="contact-details contact-card">
+          <h3>Visit or Contact</h3>
+          <p class="address">66 Lincoln St<br/>Exeter, NH 03833<br/>United States</p>
+          <iframe class="mini-map" src="https://www.google.com/maps?q=66+Lincoln+St+Exeter+NH+03833&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" aria-hidden="true"></iframe>
+
+          <p><a class="muted" href="https://www.google.com/maps/search/?api=1&query=66+Lincoln+St+Exeter+NH+03833" target="_blank" rel="noopener">Open in Google Maps</a></p>
+
+          <div class="contact-lines">
+            <p><strong>Phone</strong><br/><a href="tel:6035835164">(603) 583-5164</a></p>
+            <p><strong>Hours</strong><br/><span class="hours"><strong>Every Day</strong> — 7:30AM - 9:00PM</span></p>
+          </div>
+
+          <p class="muted">Drop by during hours for in-person help or use the form to send a message — we typically respond within a day.</p>
+        </div>
+
+        <div class="contact-image contact-card">
+          <img src="images/storeInside.jpg" alt="Store interior" />
+          <p class="muted">Stop by — friendly staff are happy to help.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>&copy; Gerry's Variety Store</p></div>
+  </footer>
+
+  <!-- Visit modal (opens with Visit & Hours) -->
+  <div id="visit-modal" class="modal" role="dialog" aria-hidden="true" aria-labelledby="visit-modal-title">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">×</button>
+      <h3 id="visit-modal-title">Visit & Hours</h3>
+      <p class="address">66 Lincoln St<br/>Exeter, NH 03833</p>
+      <p><strong>Phone</strong><br/><a href="tel:6035835164">(603) 583-5164</a></p>
+      <p><strong>Hours</strong><br/><span class="hours"><strong>Every Day</strong> — 7:30AM - 9:00PM</span></p>
+      <iframe class="modal-iframe" src="https://www.google.com/maps?q=66+Lincoln+St+Exeter+NH+03833&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <p class="muted">Open in Google Maps: <a href="https://www.google.com/maps/search/?api=1&query=66+Lincoln+St+Exeter+NH+03833" target="_blank" rel="noopener">Open</a></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
